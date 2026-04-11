@@ -1,0 +1,7 @@
+# Terraform — do not commit secrets or state
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/terraform.tfvars
+crash.log
+crash.*.log
