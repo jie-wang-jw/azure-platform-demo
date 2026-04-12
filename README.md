@@ -1,6 +1,6 @@
 # Azure Platform Deployment Demo
 
-Small Azure platform engineering project designed for resume and interview use.
+Small Azure platform engineering project designed for demo use.
 
 ## What It Demonstrates
 
