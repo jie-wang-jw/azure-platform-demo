@@ -7,7 +7,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return {
-        "message": "Azure Platform Deployment Demo",
+        "message": "Azure Platform Deployment Demo V2",
         "environment": os.getenv("APP_ENV", "dev"),
     }
 
